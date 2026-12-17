@@ -280,6 +280,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Yeshbind/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Yeshbind/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Yeshbind/Leetcode/tree/master/0486-predict-the-winner) |
+| [0507-perfect-number](https://github.com/Yeshbind/Leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Yeshbind/Leetcode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Yeshbind/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/Yeshbind/Leetcode/tree/master/0633-sum-of-square-numbers) |
