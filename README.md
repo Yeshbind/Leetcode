@@ -277,6 +277,7 @@
 | [0189-rotate-array](https://github.com/Yeshbind/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Yeshbind/Leetcode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/Yeshbind/Leetcode/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Yeshbind/Leetcode/tree/master/0319-bulb-switcher) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Yeshbind/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/Yeshbind/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Yeshbind/Leetcode/tree/master/0415-add-strings) |
@@ -905,4 +906,8 @@
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Yeshbind/Leetcode/tree/master/0543-diameter-of-binary-tree) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Yeshbind/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
